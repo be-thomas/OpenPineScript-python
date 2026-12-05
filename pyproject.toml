@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "openpinescript"
-version = "0.2.1"
+version = "0.2.2"
 description = "Free, open-source TradingView alternative engine: run Pine Script (v1-v6) locally and offline: indicators, plots and strategy backtests. Python wrapper over the openpinescript engine, no Node install needed."
 readme = "README.md"
 requires-python = ">=3.9"
