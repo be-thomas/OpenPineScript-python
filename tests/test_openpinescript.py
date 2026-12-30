@@ -19,8 +19,8 @@ def cli(*args):
 
 
 def test_versions():
-    assert openpinescript.engine_version() == "0.2.2"
-    assert openpinescript.__version__.startswith("0.2.2")
+    assert openpinescript.engine_version() == "1.0.0"
+    assert openpinescript.__version__.startswith("1.0.0")
 
 
 def test_cli_help():
